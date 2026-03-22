@@ -1,0 +1,6 @@
+# ...existing code...
+backend/.env
+.env
+frontend/.env
+.env.local
+.env.*.local
